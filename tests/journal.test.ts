@@ -85,7 +85,7 @@ test('the journal keeps stable IDs and dates the newest essay December 3', () =>
 
 test('editorial covers ship locally with descriptions and bounded payloads', () => {
   const covers = BLOG_POSTS.filter(post => post.cover);
-  assert.equal(covers.length, 5);
+  assert.equal(covers.length, 6);
   for (const post of covers) {
     assert.equal(post.image, post.cover!.src, 'Social image matches the visible artwork');
     assert.ok(post.cover!.alt.length > 30, 'Artwork has a useful description');

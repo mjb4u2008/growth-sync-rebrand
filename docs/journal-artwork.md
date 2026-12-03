@@ -8,6 +8,8 @@ Three original editorial images were generated with the built-in image-generatio
 - `public/journal/tanner.jpg`: JPEG encoding of the already-published, supplied Tanner photograph from `public/blog/why-i-joined-growthsync.png`. The article uses a CSS crop; no facial or identity edits.
 - `public/journal/built-around-the-business.jpg`: generated November 17, 2026. Graphite and glass structures fitted around a continuous orange thread; a conceptual illustration of software shaped around a business. Optimized to 1600 × 900, 172 KB.
 
+- `public/journal/after-saas.jpg`: generated December 3, 2026 with the built-in image tool using the latest journal cover as a style reference. Removable glass modules rest on a graphite foundation with an orange inlay.
+
 ## Final prompts
 
 ### A new kind of company
@@ -25,6 +27,10 @@ Original wide editorial art for a thoughtful startup engineering essay about wor
 ### Built around the business
 
 Create a wide 16:9 editorial art photograph in the existing GrowthSync journal's material language: graphite, smoked glass, warm orange, and a pale neutral studio background. A solid central graphite form is surrounded by precisely fitted open frames and folded planes, each shaped to meet it, while one orange filament connects the whole assembly. A few unused standard frames sit farther away as a quiet secondary detail. The composition expresses software built around the shape of a business. Architectural model scale, tactile materials, careful physical construction, soft directional daylight and generous negative space. No text, lettering, logo, UI, people, neon, or circuit-board imagery. The existing journal covers were supplied as visual references.
+
+### After SaaS
+
+Use case: stylized-concept. Create one original 16:9 GrowthSync Journal editorial cover for After SaaS. The supplied latest cover is a style reference only. Photograph a precise physical sculpture on a pale warm-white studio floor: a broad low graphite foundation with a vivid orange inlaid path branching into machined channels. Three distinct lightweight smoked-glass application modules fit into the base; a fourth module rests beside a vacant socket, exposing the path beneath. Make the horizontal foundation the strong unmistakable silhouette and the orange inlay legible at thumbnail size. Sophisticated collectible design-object photography, oblique overhead view, meticulous real materials, directional soft daylight, beautiful shadows and reflections, quiet composition with generous margin. Graphite, neutral white and GrowthSync orange. No lettering, UI, logos, figures, circuitry clichés, or neon.
 
 ## Reading figures
 
