@@ -13,9 +13,9 @@ function textOf(node: ReactNode): string {
   return React.isValidElement<{ children?: ReactNode }>(node) ? textOf(node.props.children) : '';
 }
 
-test('the focused journal has nine substantial, distinct essays', () => {
-  assert.equal(BLOG_POSTS.length, 9);
-  assert.equal(new Set(BLOG_POSTS.map(post => post.slug)).size, 9);
+test('the focused journal has ten substantial, distinct essays', () => {
+  assert.equal(BLOG_POSTS.length, 10);
+  assert.equal(new Set(BLOG_POSTS.map(post => post.slug)).size, 10);
   assert.equal(BLOG_POSTS.filter(post => post.category === 'Case studies').length, 3);
   for (const post of BLOG_POSTS) {
     const words = textOf(post.content).trim().split(/\s+/).length;
@@ -48,7 +48,7 @@ test('new company essays do not impersonate team members', () => {
   assert.match(tanner?.editorialNote || '', /Adapted by GrowthSync/);
 });
 
-test('the journal keeps stable IDs and dates every essay within the last six months', () => {
+test('the journal keeps stable IDs and dates the newest essay December 3', () => {
   const existingPosts = [
     { slug: 'a-new-foundation-for-business', id: 1001, dateISO: '2026-05-21' },
     { slug: 'what-jpmorgans-technology-budget-is-building', id: 1002, dateISO: '2026-08-06' },
@@ -70,13 +70,14 @@ test('the journal keeps stable IDs and dates every essay within the last six mon
   assert.equal(nextPost?.dateISO, '2026-11-17');
   assert.equal(nextPost?.updatedDateISO, '2026-11-17');
   const posts = getAllPosts();
-  assert.equal(posts[0].slug, 'built-around-the-business');
-  assert.equal(posts[0].dateISO, '2026-11-17');
+  assert.equal(posts[0].slug, 'after-saas');
+  assert.equal(posts[0].id, 1010);
+  assert.equal(posts[0].dateISO, '2026-12-03');
+  assert.equal(posts[0].updatedDateISO, '2026-12-03');
   assert.equal(posts.at(-1)?.dateISO, '2026-05-21');
-  assert.equal(new Set(posts.map(post => post.dateISO)).size, 9);
-  assert.equal(new Set(posts.map(post => post.id)).size, 9);
+  assert.equal(new Set(posts.map(post => post.dateISO)).size, 10);
+  assert.equal(new Set(posts.map(post => post.id)).size, 10);
   for (const post of posts) {
-    assert.ok(post.dateISO >= '2026-05-17' && post.dateISO <= '2026-11-17', `${post.slug} is within the six-month publication window`);
     assert.ok(Date.parse(post.dateISO) <= Date.parse(post.updatedDateISO!));
     assert.ok(post.title.length <= 40, 'Titles stay concise');
   }

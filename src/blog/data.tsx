@@ -10,12 +10,12 @@ import { memoryEssay } from './journal/company-memory';
 import { capabilityEssay } from './journal/capability';
 import { tannerEssay } from './journal/tanner';
 import { builtAroundBusinessEssay } from './journal/built-around-the-business';
+import { afterSaasEssay } from './journal/after-saas';
 
 const essays = [foundationEssay, jpmorganEssay, walmartEssay, infrastructureEssay,
-  operatingSystemEssay, memoryEssay, capabilityEssay, tannerEssay, builtAroundBusinessEssay];
+  operatingSystemEssay, memoryEssay, capabilityEssay, tannerEssay, builtAroundBusinessEssay, afterSaasEssay];
 
-// Editorial timeline: all nine essays fall within May–November 2026.
-// Each also carries the actual latest revision date separately.
+// Publication dates live here. The November refresh applies to the earlier essays.
 const essayDates: Record<string, string> = {
   'a-new-foundation-for-business': '2026-05-21',
   'your-companys-memory-should-belong-to-your-company': '2026-06-11',
@@ -27,6 +27,7 @@ const essayDates: Record<string, string> = {
   'walmart-company-context-operating-capability': '2026-09-17',
   'capacity-is-not-a-business-capability': '2026-10-30',
   'built-around-the-business': '2026-11-17',
+  'after-saas': '2026-12-03',
 };
 
 const dateFormat = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
@@ -40,15 +41,16 @@ function textOf(node: ReactNode): string {
 }
 
 export const BLOG_POSTS: BlogPost[] = essays.map((essay, index) => {
-  const updatedDateISO = journalRefreshDateISO;
+  const dateISO = essayDates[essay.slug];
+  const updatedDateISO = dateISO > journalRefreshDateISO ? dateISO : journalRefreshDateISO;
   return {
     ...essay,
     id: 1001 + index,
     tab: essay.category === 'Case studies' ? 'Market Studies' : 'Tech Corner',
     signalType: essay.category,
     author: { name: 'GrowthSync', role: 'The GrowthSync team', initials: 'GS' },
-    date: dateFormat.format(new Date(essayDates[essay.slug])),
-    dateISO: essayDates[essay.slug],
+    date: dateFormat.format(new Date(dateISO)),
+    dateISO,
     updatedDateISO,
     updatedDate: dateFormat.format(new Date(updatedDateISO)),
     readTime: `${Math.max(1, Math.ceil(textOf(essay.content).trim().split(/\s+/).length / 200))} min read`,
