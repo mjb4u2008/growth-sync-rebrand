@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import type { JournalEssay } from './types';
 
 export const afterSaasEssay: JournalEssay = {
@@ -28,7 +27,7 @@ export const afterSaasEssay: JournalEssay = {
 
     <h2 id="what-the-company-keeps">What the company keeps</h2>
     <p>We call this data localization. A business governs the records its workflows rely on, sets who can use them, and can carry that understanding into the next application. It can still use managed storage, remote models, and specialist providers. What matters is who decides which information can move and which system has the authority to change it.</p>
-    <p>For the merchant, the payment provider remains authoritative about whether money moved. The business can still govern the relationship between a payment, an order, a ticket, and an approval. That relationship is what makes the records useful across tools. We wrote about how much can disappear when those relationships are lost in <Link to="/blog/your-companys-memory-should-belong-to-your-company">The end of starting over</Link>.</p>
+    <p>For the merchant, the payment provider remains authoritative about whether money moved. The business can still govern the relationship between a payment, an order, a ticket, and an approval. That relationship is what makes the records useful across tools. We wrote about how much can disappear when those relationships are lost in <a href="/blog/your-companys-memory-should-belong-to-your-company">The end of starting over</a>.</p>
     <p>The same principle applies to access. A support agent may see enough to propose a refund. Issuing one is a separate operation. If a manager revokes authority while a case is open, the current rule needs to govern the write. <a href="https://web.mit.edu/6.033/2002/wwwdocs/papers/endtoend.pdf">Saltzer, Reed, and Clark’s end-to-end argument</a> gives us a way to think about that boundary. A connector can confirm delivery. The workflow has to determine whether the business rule was honored.</p>
 
     <h2 id="how-the-harness-earns-its-keep">How the harness earns its keep</h2>
@@ -40,6 +39,6 @@ export const afterSaasEssay: JournalEssay = {
     <h2 id="what-will-still-be-worth-buying">What will still be worth buying</h2>
     <p>A marketplace brings the other side of a transaction. A payment network brings reach and settlement. Some services take on regulatory obligations that would be expensive for a business to assume alone. Companies will still buy those capabilities even if they use them through software they build themselves.</p>
     <p>Our thesis is most exposed to a simpler test. After the support migration, how much work does it take to add a returns portal? Can it inherit the order and approval model? How much does it cost to keep both workflows correct when policy changes or a provider fails? If each application adds a new maintenance burden, cheaper generation alone gives the business little reason to switch.</p>
-    <p>We’re building Core at GrowthSync so the next workflow can start with what the business has already established. A company should be able to change the application, the model, or the runtime and still know what it promised and who can act on that promise. If you have a workflow you want to replace, <Link to="/book-a-call">book a call with us</Link>.</p>
+    <p>We’re building Core at GrowthSync so the next workflow can start with what the business has already established. A company should be able to change the application, the model, or the runtime and still know what it promised and who can act on that promise. If you have a workflow you want to replace, <a href="/book-a-call">book a call with us</a>.</p>
   </>,
 };
