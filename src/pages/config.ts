@@ -14,8 +14,7 @@ export const LOGIN_URL = "https://app.growthsync.com";
 /** Support contact used by the published GrowthSync policies. */
 export const CONTACT_EMAIL = "support@growthsync.com";
 
-/** Original published terms; their substantive wording is unchanged. */
-export const LEGAL_EFFECTIVE_DATE = "July 16, 2026";
+export const YOUTUBE_TERMS_URL = "https://www.youtube.com/t/terms";
 
-/** Factual website intake, processor, and attribution disclosure update. */
-export const PRIVACY_EFFECTIVE_DATE = "November 1, 2026";
+export const LEGAL_EFFECTIVE_DATE = "December 15, 2026";
+export const PRIVACY_EFFECTIVE_DATE = "December 15, 2026";

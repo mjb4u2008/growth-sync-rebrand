@@ -1,11 +1,11 @@
 /**
- * Published GrowthSync terms, carried over without substantive changes:
+ * Original GrowthSync terms before the YouTube update:
  * https://www.growthsync.com/legals/terms-of-service
  * Read November 1, 2026. Effective July 16, 2026.
  * Links to the former landing host now use the equivalent local routes.
  */
 import { useEffect } from 'react';
-import { CONTACT_EMAIL, LEGAL_EFFECTIVE_DATE } from './config';
+import { CONTACT_EMAIL, LEGAL_EFFECTIVE_DATE, YOUTUBE_TERMS_URL } from './config';
 import '@/styles/legal.css';
 
 export function Terms() {
@@ -30,7 +30,7 @@ export function Terms() {
       <p>These terms are an agreement between you and GrowthSync (“we”, “us”). They cover this website and, once you create an account, the GrowthSync product. If anything is unclear, email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
 
       <h2>The service</h2>
-      <p>GrowthSync is a social listening and reply tool. You connect your business accounts on supported platforms (currently Instagram, TikTok, and Shopify; the in-product connect screen is the current list). GrowthSync captures the comments, mentions, and DMs on those accounts, turns them into insights, and, where you switch it on, drafts and sends replies on your behalf. Some features use AI models to draft text and route conversations.</p>
+      <p>GrowthSync is a social listening and reply tool. You connect your business accounts on supported platforms (including Instagram, TikTok, Shopify, and YouTube; the in-product connect screen is the current list). Where supported and authorized, GrowthSync captures comments, mentions, and DMs on those accounts and turns them into insights. If you enable replies, GrowthSync drafts and sends them on your behalf. Some features use AI models to draft text and route conversations.</p>
 
       <h2>Your account</h2>
       <ul>
@@ -44,6 +44,7 @@ export function Terms() {
       <ul>
         <li>You connect accounts through each platform’s official API and only within the permissions you grant. You can disconnect a platform at any time.</li>
         <li>Your use of each connected platform stays subject to that platform’s own terms. GrowthSync enforces platform messaging rules (for example Meta’s messaging window and send-rate limits), and you agree not to work around them.</li>
+        <li>GrowthSync uses YouTube API Services. By using GrowthSync’s YouTube features, you agree to be bound by the <a href={YOUTUBE_TERMS_URL}>YouTube Terms of Service</a>.</li>
         <li>Platforms can change or revoke API access at any time. If that happens, features that depend on the affected platform may stop working, and that isn’t a breach of these terms by us.</li>
       </ul>
 

@@ -21,8 +21,8 @@ const staticPages: SitemapEntry[] = [
   { loc: `${SITE_URL}/blog`, lastmod: latestBlogDate, changefreq: 'weekly', priority: '0.8' },
   { loc: `${SITE_URL}/book-a-call`, lastmod: latestBlogDate, changefreq: 'monthly', priority: '0.9' },
   { loc: `${SITE_URL}/pricing`, lastmod: latestBlogDate, changefreq: 'monthly', priority: '0.7' },
-  { loc: `${SITE_URL}/privacy`, lastmod: '2026-11-01', changefreq: 'yearly', priority: '0.3' },
-  { loc: `${SITE_URL}/terms`, lastmod: '2026-07-16', changefreq: 'yearly', priority: '0.3' },
+  { loc: `${SITE_URL}/privacy`, lastmod: '2026-12-15', changefreq: 'yearly', priority: '0.3' },
+  { loc: `${SITE_URL}/terms`, lastmod: '2026-12-15', changefreq: 'yearly', priority: '0.3' },
 ];
 
 const footerPages = [
